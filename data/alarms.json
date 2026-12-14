@@ -1,0 +1,66 @@
+[
+  {
+    "id": "alarm-1794324589093-0",
+    "deviceId": "dev-001",
+    "type": "temperature",
+    "message": "Temperature reading exceeds limit: 32",
+    "timestamp": "2026-11-10T15:29:47.282Z",
+    "acknowledged": true
+  },
+  {
+    "id": "alarm-1794325988235-0",
+    "deviceId": "dev-001",
+    "type": "temperature",
+    "message": "Temperature reading exceeds limit: 33",
+    "timestamp": "2026-11-10T15:53:06.182Z",
+    "acknowledged": true
+  },
+  {
+    "id": "alarm-1794384288816-0",
+    "deviceId": "dev-001",
+    "type": "temperature",
+    "message": "Temperature reading exceeds limit: 32",
+    "timestamp": "2026-11-11T08:04:47.428Z",
+    "acknowledged": true
+  },
+  {
+    "id": "alarm-1794392092740-0",
+    "deviceId": "dev-001",
+    "type": "temperature",
+    "message": "Temperature reading exceeds limit: 35",
+    "timestamp": "2026-11-11T10:14:49.907Z",
+    "acknowledged": true
+  },
+  {
+    "id": "alarm-1794824049193-0",
+    "deviceId": "test-alarm-device-1794824048992-84183",
+    "type": "temperature",
+    "message": "Temperature reading exceeds limit: 31",
+    "timestamp": "2026-11-16T10:14:09.180Z",
+    "acknowledged": true
+  },
+  {
+    "id": "alarm-1794824065501-0",
+    "deviceId": "test-alarm-device-1794824065259-86057",
+    "type": "temperature",
+    "message": "Temperature reading exceeds limit: 31",
+    "timestamp": "2026-11-16T10:14:25.490Z",
+    "acknowledged": true
+  },
+  {
+    "id": "alarm-1794826387705-0",
+    "deviceId": "test-alarm-device-1794826387525-270011",
+    "type": "temperature",
+    "message": "Temperature reading exceeds limit: 31",
+    "timestamp": "2026-11-16T10:53:07.701Z",
+    "acknowledged": true
+  },
+  {
+    "id": "alarm-1794826393237-0",
+    "deviceId": "test-alarm-device-1794826393104-271050",
+    "type": "temperature",
+    "message": "Temperature reading exceeds limit: 31",
+    "timestamp": "2026-11-16T10:53:13.233Z",
+    "acknowledged": true
+  }
+]

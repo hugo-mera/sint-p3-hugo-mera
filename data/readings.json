@@ -1,0 +1,70 @@
+[
+  {
+    "deviceId": "dev-001",
+    "measurement": "32",
+    "timestamp": "2026-11-10T15:29:47.282Z"
+  },
+  {
+    "deviceId": "dev-001",
+    "measurement": "33",
+    "timestamp": "2026-11-10T15:53:06.182Z"
+  },
+  {
+    "deviceId": "dev-001",
+    "measurement": "32",
+    "timestamp": "2026-11-11T08:04:47.428Z"
+  },
+  {
+    "deviceId": "dev-001",
+    "measurement": "35",
+    "timestamp": "2026-11-11T10:14:49.907Z"
+  },
+  {
+    "deviceId": "test-alarm-device-1794824048992-84183",
+    "value": 20,
+    "measurement": 20,
+    "timestamp": "2026-11-16T10:14:09.170Z"
+  },
+  {
+    "deviceId": "test-alarm-device-1794824048992-84183",
+    "value": 31,
+    "measurement": 31,
+    "timestamp": "2026-11-16T10:14:09.180Z"
+  },
+  {
+    "deviceId": "test-alarm-device-1794824065259-86057",
+    "value": 20,
+    "measurement": 20,
+    "timestamp": "2026-11-16T10:14:25.474Z"
+  },
+  {
+    "deviceId": "test-alarm-device-1794824065259-86057",
+    "value": 31,
+    "measurement": 31,
+    "timestamp": "2026-11-16T10:14:25.490Z"
+  },
+  {
+    "deviceId": "test-alarm-device-1794826387525-270011",
+    "value": 20,
+    "measurement": 20,
+    "timestamp": "2026-11-16T10:53:07.689Z"
+  },
+  {
+    "deviceId": "test-alarm-device-1794826387525-270011",
+    "value": 31,
+    "measurement": 31,
+    "timestamp": "2026-11-16T10:53:07.701Z"
+  },
+  {
+    "deviceId": "test-alarm-device-1794826393104-271050",
+    "value": 20,
+    "measurement": 20,
+    "timestamp": "2026-11-16T10:53:13.226Z"
+  },
+  {
+    "deviceId": "test-alarm-device-1794826393104-271050",
+    "value": 31,
+    "measurement": 31,
+    "timestamp": "2026-11-16T10:53:13.233Z"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "101",
+    "floor": 1,
+    "type": "double"
+  },
+  {
+    "id": "test-room-1794824048992-84183",
+    "floor": 2,
+    "type": "double"
+  },
+  {
+    "id": "test-device-room-1794824048992-84183",
+    "floor": 2,
+    "type": "double"
+  },
+  {
+    "id": "test-alarm-room-1794824048992-84183",
+    "floor": 2,
+    "type": "double"
+  },
+  {
+    "id": "test-room-1794824065259-86057",
+    "floor": 2,
+    "type": "double"
+  },
+  {
+    "id": "test-device-room-1794824065259-86057",
+    "floor": 2,
+    "type": "double"
+  },
+  {
+    "id": "test-alarm-room-1794824065259-86057",
+    "floor": 2,
+    "type": "double"
+  },
+  {
+    "id": "test-room-1794826387525-270011",
+    "floor": 2,
+    "type": "double"
+  },
+  {
+    "id": "test-device-room-1794826387525-270011",
+    "floor": 2,
+    "type": "double"
+  },
+  {
+    "id": "test-alarm-room-1794826387525-270011",
+    "floor": 2,
+    "type": "double"
+  },
+  {
+    "id": "test-room-1794826393104-271050",
+    "floor": 2,
+    "type": "double"
+  },
+  {
+    "id": "test-device-room-1794826393104-271050",
+    "floor": 2,
+    "type": "double"
+  },
+  {
+    "id": "test-alarm-room-1794826393104-271050",
+    "floor": 2,
+    "type": "double"
+  }
+]

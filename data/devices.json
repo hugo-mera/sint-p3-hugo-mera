@@ -1,0 +1,32 @@
+[
+  {
+    "id": "dev-001",
+    "roomId": "101",
+    "type": "temperature",
+    "label": "ñiwuqfh"
+  },
+  {
+    "id": "test-alarm-device-1794824048992-84183",
+    "roomId": "test-alarm-room-1794824048992-84183",
+    "type": "temperature",
+    "label": "Alarm test sensor"
+  },
+  {
+    "id": "test-alarm-device-1794824065259-86057",
+    "roomId": "test-alarm-room-1794824065259-86057",
+    "type": "temperature",
+    "label": "Alarm test sensor"
+  },
+  {
+    "id": "test-alarm-device-1794826387525-270011",
+    "roomId": "test-alarm-room-1794826387525-270011",
+    "type": "temperature",
+    "label": "Alarm test sensor"
+  },
+  {
+    "id": "test-alarm-device-1794826393104-271050",
+    "roomId": "test-alarm-room-1794826393104-271050",
+    "type": "temperature",
+    "label": "Alarm test sensor"
+  }
+]

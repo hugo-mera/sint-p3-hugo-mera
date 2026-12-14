@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rooms - P2 Smart Hotel</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body data-page="rooms">
+    <nav>
+      <a href="/index.html" aria-label="Home"><img class="nav-icon" src="/pictures/home-icon.svg" alt=""></a>
+      <a href="/rooms.html" aria-label="Rooms"><img class="nav-icon" src="/pictures/rooms-icon.svg" alt=""></a>
+      <a href="/devices.html" aria-label="Devices"><img class="nav-icon" src="/pictures/device-icon.svg" alt=""></a>
+      <a href="/alarms.html" aria-label="Alarms"><img class="nav-icon" src="/pictures/alarm-icon.svg" alt=""></a>
+      <span class="nav-title">P2 Smart Hotel</span>
+    </nav>
+    <main>
+      <h1>Rooms</h1>
+      <p id="message" hidden></p>
+      <section>
+        <h2 id="room-list-heading">Room list</h2>
+        <button id="refresh" type="button">Refresh</button>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Room</th>
+              <th scope="col">Floor</th>
+              <th scope="col">Type</th>
+              <th scope="col">Options</th>
+            </tr>
+          </thead>
+          <tbody id="rooms-list">
+            <tr><td colspan="4">Loading rooms…</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section>
+        <h2 id="create-room-heading">Create a room</h2>
+        <form id="room-form">
+          <label for="room-id">Room ID</label>
+          <input id="room-id" name="id" required placeholder="203">
+          <label for="room-floor">Floor</label>
+          <input id="room-floor" name="floor" type="number" step="1" required placeholder="2">
+          <label for="room-type">Type</label>
+          <input id="room-type" name="type" required placeholder="double">
+          <button type="submit">Create room</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

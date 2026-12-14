@@ -1,0 +1,29 @@
+{
+  "name": "sint-p2-hugo-mera",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+
+    "start:rooms": "node src/rooms-service/server.js",
+    "start:devices": "node src/devices-service/server.js",
+    "start:alarms": "node src/alarms-service/server.js",
+    "start:proxy": "node src/proxy-service/server.js",
+
+    "dev:rooms": "node --watch src/rooms-service/server.js",
+    "dev:devices": "node --watch src/devices-service/server.js",
+    "dev:alarms": "node --watch src/alarms-service/server.js",
+    "dev:proxy": "node --watch src/proxy-service/server.js",
+
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "express": "^4.18.3",
+    "http-proxy-middleware": "^4.2.2"
+  },
+  "devDependencies": {
+    "vitest": "^1.6.0"
+  }
+}

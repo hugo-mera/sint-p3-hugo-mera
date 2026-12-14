@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Devices - P2 Smart Hotel</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body data-page="devices">
+    <nav>
+      <a href="/index.html" aria-label="Home"><img class="nav-icon" src="/pictures/home-icon.svg" alt=""></a>
+      <a href="/rooms.html" aria-label="Rooms"><img class="nav-icon" src="/pictures/rooms-icon.svg" alt=""></a>
+      <a href="/devices.html" aria-label="Devices"><img class="nav-icon" src="/pictures/device-icon.svg" alt=""></a>
+      <a href="/alarms.html" aria-label="Alarms"><img class="nav-icon" src="/pictures/alarm-icon.svg" alt=""></a>
+      <span class="nav-title">P2 Smart Hotel</span>
+    </nav>
+    <main>
+      <h1>Devices</h1>
+      <p id="message" hidden></p>
+      <section>
+        <h2 id="device-list-heading">Device list</h2>
+        <button id="refresh" type="button">Refresh</button>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Device</th>
+              <th scope="col">Room</th>
+              <th scope="col">Type</th>
+              <th scope="col">Label</th>
+              <th scope="col">Options</th>
+            </tr>
+          </thead>
+          <tbody id="devices-list">
+            <tr><td colspan="5">Loading devices…</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <div class="device-actions">
+        <section>
+          <h2 id="create-device-heading">Create a device</h2>
+          <form id="device-form">
+            <label for="device-id">Device ID</label>
+            <input id="device-id" name="id" required placeholder="dev-001">
+
+            <label for="device-roomId">Room ID</label>
+            <input id="device-roomId" name="roomId" required placeholder="203">
+
+            <label for="device-type">Type</label>
+            <input id="device-type" name="type" required placeholder="Light sensor 203">
+
+            <label for="device-label">Label</label>
+            <input id="device-label" name="label" required placeholder="Living Room Light">
+
+            <button type="submit">Create device</button>
+          </form>
+        </section>
+        <section>
+          <h2 id="input-telemetry-reading-header">Input telemetry reading</h2>
+          <form id="telemetry-form">
+            <label for="reading-device-id">Device ID</label>
+            <input id="reading-device-id" name="deviceId" required placeholder="dev-001">
+
+            <label for="measurement-value">Measurement value</label>
+            <input id="measurement-value" name="measurement" type="number" step="any" required placeholder="28.5">
+
+            <button type="submit">Input telemetry</button>
+          </form>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Alarms - P2 Smart Hotel</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body data-page="alarms">
+    <nav>
+      <a href="/index.html" aria-label="Home"><img class="nav-icon" src="/pictures/home-icon.svg" alt=""></a>
+      <a href="/rooms.html" aria-label="Rooms"><img class="nav-icon" src="/pictures/rooms-icon.svg" alt=""></a>
+      <a href="/devices.html" aria-label="Devices"><img class="nav-icon" src="/pictures/device-icon.svg" alt=""></a>
+      <a href="/alarms.html" aria-label="Alarms"><img class="nav-icon" src="/pictures/alarm-icon.svg" alt=""></a>
+      <span class="nav-title">P2 Smart Hotel</span>
+    </nav>
+    <main>
+      <h1>Alarms</h1>
+      <p id="message" hidden></p>
+      <section>
+        <h2 id="alarm-list-heading">Alarm list</h2>
+        <button id="refresh" type="button">Refresh</button>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Alarm</th>
+              <th scope="col">Device</th>
+              <th scope="col">Type</th>
+              <th scope="col">Message</th>
+              <th scope="col">Timestamp</th>
+              <th scope="col">Acknowledged</th>
+              <th scope="col">Options</th>
+            </tr>
+          </thead>
+          <tbody id="alarms-list">
+            <tr><td colspan="7">Loading alarms...</td></tr>
+          </tbody>
+        </table>
+      </section>
+    
+    </main>
+  </body>
+</html>
